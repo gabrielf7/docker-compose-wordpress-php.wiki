@@ -1,6 +1,6 @@
 # Bem-vindos
 
-A princípio, esse repositório destinam-se àqueles que desejam conhecer como implementar de formar simples as seguintes etapas:
+A princípio, esse repositório destinam-se àqueles que desejam conhecer o docker-compose, e também implementar de formar simples as seguintes etapas:
 - Criar um container com Banco de Dados MySql.
 - Criar um container com Apache e PHP.
 - Criar um container com PhpMyAdmin.
