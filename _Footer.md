@@ -1,0 +1,1 @@
+© 2021 Todos os direitos são reservados. O [GabrilF7](https://github.com/gabrielf7) criou esse repositório para falar sobre Docker-Compose.
