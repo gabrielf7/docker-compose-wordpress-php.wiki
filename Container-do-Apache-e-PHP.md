@@ -1,4 +1,4 @@
-Para criar esse container foi divido em três ações.
+Para criar esse container foi divido em duas ações.
 
 ### | Configuração do Apache e PHP no Docker-Compose
 
