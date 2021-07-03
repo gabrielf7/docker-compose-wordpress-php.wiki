@@ -40,7 +40,7 @@ docker-compose up -d
 
 ![](https://github.com/gabrielf7/docker-compose-wordpress-php/blob/master/www/setWordpress-config-correta.png)
 
-|_> Caso ocorra erros, insira os dados conforme a imagem e caminho do arquivo.
+|_> Caso ocorra erros nesse recurso depois de levantar os containers, insira os dados conforme a imagem e caminho do arquivo.
 
 
 
