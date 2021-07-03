@@ -33,3 +33,18 @@ docker-compose up -d
 
 ```
 |_> Com esse comando utilizado no terminal da pasta raiz, será possível criar e levantar o container. Observe mais comandos [nesse link](https://github.com/gabrielf7/docker-compose-wordpress-php/wiki/Comandos-Importantes).
+
+### | Configuração do Worpress já setado
+
+##### Caminho: [/www/wp/wp-config.php](https://github.com/gabrielf7/docker-compose-wordpress-php)
+
+![](https://github.com/gabrielf7/docker-compose-wordpress-php/blob/master/www/setWordpress-config-correta.png)
+
+|_> Caso ocorra erros, insira os dados conforme a imagem e caminho do arquivo.
+
+
+
+
+
+
+
