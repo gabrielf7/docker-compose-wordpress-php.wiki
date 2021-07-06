@@ -36,10 +36,3 @@ docker-compose up -d
 
 ```
 |_> Com esse comando utilizado no terminal da pasta raiz, será possível criar e levantar o container. Observe mais comandos [nesse link](https://github.com/gabrielf7/docker-compose-wordpress-php/wiki/Comandos-Importantes).
-
-```
-
-docker exec -i mysql-container mysql -uroot -pdevjg < server/db/dados.sql
-
-```
-|_> O comando insere as configurações vinda do arquivo “dados.sql” do caminho “server/db/dados.sql”.
