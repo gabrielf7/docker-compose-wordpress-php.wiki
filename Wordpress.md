@@ -1,4 +1,4 @@
-Para criar esse container foi utilizado a seguinte ação.
+Para criar esse container foi divido em três ações.
 
 ### | Configuração do Wordpress no Docker-Compose
 
